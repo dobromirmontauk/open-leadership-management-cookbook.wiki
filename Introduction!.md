@@ -8,10 +8,24 @@ A good cookbook does a few things. This is inspired by [Mastering the Art of Fre
  * Create magical dishes by combining all of the above in interesting ways.
  * Explore variations on the themes.
 
-We'll use a similar structure here. We'll break down our most complex leadership & management recipes into combinations of simpler building blocks. Hopefully as you grow in your career, you'll move up the recipe complexity ladder and feel comfortable trying the hardest ones! And, as an open cookbook, we encourage you to add your own variations, techniques, insights, or entirely new recipes here. 
+We'll use a similar structure here. We'll break down our most complex leadership & management recipes into combinations of simpler building blocks. Hopefully as you grow in your career, you'll move up the recipe complexity ladder and feel comfortable trying the hardest ones! And, as an open cookbook, we encourage you to add your own variations, techniques, insights, or entirely new recipes here. The goal of this cookbook is not to be 100% comprehensive; the topic is too vast for that. In many cases, we'll give a few example recipes, and then point at entire chapters or books dedicated to the subject. 
 
-Table of Contents
-  1. [Techniques](techniques): 
+# About this book
 
-## Techniques
-Leadership & Management is fundamentally about changing _what people are doing_ by changing _how they think_. 
+## "Leadership" vs "Management"
+Both Leadership & Management are fundamentally about changing how people think. Change how they think, and they'll behave differently. Change how they behave, and they'll reach different outcomes. Like the physics equivalents of acceleration, velocity, and position, to reach a certain (x, y, z, t) one must focus on the correct acceleration. To create the necessary outcomes, we must focus on how people think.
+
+*Leadership* and *Management* are not opposites, they are two ends of a spectrum of work that we do to change how people think. On the Leadership side of the spectrum, we are focused on _direction_: how do we need to change how people think so we end up at the best possible outcome? On the Management side of the spectrum, we are focused on _efficiency_: how do we need to change how people think so we get there with the least possible effort (money, time, resources)? Great leaders find inspirational, yet attainable, outcomes for the team. Great managers make getting there look easy. Those that can do both create a dynamic organization that fluidly navigates the unexpected challenges every ambitious team encounters.
+
+## Audience: Engineering
+All of the recipes in this cookbook are built assuming that the cook is a _software engineering_ leader & manager. That doesn't mean that the recipes can't be altered to fit a different palate; like a type of cuisine, many of them can be adopted whole-sale, while others might be usable with minor modifications. Some may not work at all. 
+
+# Table of Contents
+
+  1. [Definitions](definitions)
+  1. [Ingredients](ingredients): a discussion of the key ingredients that, if we combine them in the right way, will make people think differently.
+  1. [Equipment](equipment): a discussion on the various tools that you have to combine those ingredients.
+  1. [Recipes](recipes): 
+  1. [Meals](meals): 
+  1. [Feasts](feasts): 
+  1. [Appendix](appendix): 
