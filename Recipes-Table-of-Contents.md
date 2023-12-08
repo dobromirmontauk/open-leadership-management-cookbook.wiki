@@ -1,7 +1,7 @@
 # Table of Contents
-1. Leadership
+1. [Leadership](leadership)
   1. 
-1. Management
+1. [Management](management)
   1. (Winning)[winning]
   1. (Increasing the Capacity to Win)[increasing]
     1. (Reward Systems)[reward]
