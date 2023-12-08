@@ -1,4 +1,4 @@
-#Welcome! 
+#Welcome!
 Leadership & Management is like cooking. Everyone has their own style, and there's no "right" or "wrong" way to do it. We all learn by watching others, tasting their delicious (or not so much...) creations, and combining our favorite discoveries into our own unique dishes. So, since it is like cooking, we should have a Leadership & Management Cookbook! This is my attempt to start it.
 
 A good cookbook does a few things. This is inspired by [Mastering the Art of French Cooking](https://www.amazon.com/Mastering-Art-French-Cooking-Vol/dp/0375413405/ref=pd_lpo_sccl_3/143-3838692-8843936?pd_rd_w=kCaD4&content-id=amzn1.sym.116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_p=116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_r=K3BWES5N26QFD5JSQ0DF&pd_rd_wg=bV24H&pd_rd_r=7acd5025-4ac0-40a2-b8e5-2a5c75b610ac&pd_rd_i=0375413405&psc=1)
