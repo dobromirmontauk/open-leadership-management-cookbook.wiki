@@ -1,13 +1,13 @@
 # Table of Contents
 1. [Leadership](leadership)
   1. 
-1. [Management](management)
-   1. [Winning](winning)
+1. [Management](recipes/management)
+   1. [Winning](recipes/management/winning)
    1. [Increasing the Capacity to Win](increasing)
       1. [Reward Systems](reward)
-         1. [Reward philosophy](reward_philosophy)
-         1. [Compensation](comp)
-            1. [Equity](equity)
+         1. [Reward philosophy](recipes/management/winning/reward_philosophy)
+         1. [Compensation](recipes/management/winning/reward/comp)
+            1. [Equity](recipes/management/winning/reward/comp/equity)
             1. [Cash](cash)
             1. [Bonuses](bonuses)
             1. [Planning Tool](comp_planning)
